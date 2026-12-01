@@ -1,0 +1,4 @@
+requests>=2.31
+websockets>=13
+certifi
+tzdata

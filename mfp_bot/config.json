@@ -1,0 +1,108 @@
+{
+  "markets": {
+    "NAS100": {
+      "market_id": "composite|XYZ100",
+      "provider": "composite",
+      "coin": "XYZ100",
+      "distance_points": 45,
+      "fee_pct": 0.0025,
+      "price_tick": 0.1,
+      "distance_pct": 0.25,
+      "leverage": 10
+    },
+    "BTC": {
+      "market_id": "binance|BTCUSDT",
+      "provider": "binance",
+      "coin": "BTCUSDT",
+      "distance_points": 100,
+      "fee_pct": 0.03,
+      "price_tick": 0.1,
+      "distance_pct": 0.40,
+      "leverage": 10
+    }
+  },
+  "ema_period": 21,
+  "candle_interval": "5m",
+  "history_candles": 200,
+  "ny_session_trend": {"enabled": true, "interval": "1m", "ema_period": 21, "start": "09:30", "end": "16:00"},
+
+  "base_risk_pct": 0.375,
+  "base_risk_usd": null,
+  "on_ladder_full": "reset",
+  "ladder_mode": "win",
+  "win_ladder_max_step": 2,
+  "funded": {"ladder_mode": "loss", "base_risk_pct": 0.2},
+
+  "daily_loss_pct": 3.0,
+  "allowance_share": 0.5,
+  "room_fraction": 0.9,
+  "daily_stop_buffer_usd": 20,
+  "slippage_allowance_pct": 0.05,
+
+  "margin_mode": "cross",
+  "slippage_tolerance_bps": null,
+  "recenter_tolerance_frac": 0.1,
+  "breakeven_at_r": null,
+  "breakeven_scratch_max_r": 0.1,
+  "breakeven_scratch_step": "reset",
+  "trail_at_r": 0.5,
+  "trail_swing_bars": 2,
+  "trail_to": "prev_wick",
+  "trail_buffer_points": 0.0,
+  "trail_min_gap_points": 0.5,
+  "trail_min_win_usd": 1.0,
+
+  "limits": {
+    "order_min_interval_sec": 0.6,
+    "orders_per_minute": 25,
+    "orders_per_hour": 200,
+    "gets_per_minute_sandbox": 20,
+    "gets_per_minute_live": 45
+  },
+  "account_poll_open_sec": 5,
+  "account_poll_flat_sec": 60,
+  "rest_fallback_sec": 10,
+  "pending_timeout_sec": 15,
+  "exit_grace_sec": 3,
+  "price_stale_sec": 120,
+  "entry_backoff_max_sec": 300,
+
+  "trading_hours": {
+    "enabled": true,
+    "break_start": "17:00",
+    "break_end": "18:00",
+    "friday_flatten": "16:55"
+  },
+
+  "payout_target_usd": 50,
+  "payout_check_sec": 60,
+  "payout_resume_needs_deduction": true,
+
+  "news": {
+    "before_min": 10,
+    "after_min": 2
+  },
+
+  "sim_account": {
+    "enabled": false,
+    "starting_balance": 5000,
+    "daily_loss_pct": 3,
+    "max_drawdown_pct": 5,
+    "profit_target_pct": 10,
+    "exposure_cap_usd": 200000,
+    "base_risk_pct": 0.375,
+    "payout_target_usd": 50,
+    "payout_min_usd": 50,
+    "payout_sim_delay_min": 5,
+    "summary_every_min": 60
+  },
+
+  "discord_enabled": true,
+  "discord_trade_webhook_file": "../mfp_trade_webhook.txt",
+  "discord_payout_webhook_file": "../mfp_payout_webhook.txt",
+
+  "key_file": "../mfp_key.txt",
+  "live_key_file": "../mfp_live_key.txt",
+  "data_key_file": "../mfp_data_key.txt",
+  "dry_run_balance": 100000
+}

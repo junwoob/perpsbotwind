@@ -1,0 +1,1 @@
+"""MyFundedPerps trend martingale bot."""

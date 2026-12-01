@@ -1,0 +1,16 @@
+# Secrets: never committed
+mfp_key.txt
+mfp_live_key.txt
+mfp_data_key.txt
+mfp_trade_webhook.txt
+mfp_payout_webhook.txt
+*.key
+*_webhook.txt
+# Runtime files
+.venv/
+__pycache__/
+*.pyc
+mfp_bot/state/
+mfp_bot/logs/
+.DS_Store
+account_id.txt
